@@ -1,0 +1,2 @@
+class CorrectionAgent:
+    pass
